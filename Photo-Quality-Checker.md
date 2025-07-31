@@ -8,6 +8,3 @@ This is a project I created as part of my internship with IAA.
 
 **How it works**: Image properties such as blur, darkness, or glare are retrieved and assigned a value; quality thresholds can then be used to filter out values that do not meet the standards​. If an image's values don't meet the standard, the issue will be identified.
 
-[](https://imgur.com/a/aJYys0o)
-
-![](https://imgur.com/a/aJYys0o)
