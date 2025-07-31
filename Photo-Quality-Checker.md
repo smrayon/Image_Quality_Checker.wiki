@@ -1,0 +1,11 @@
+This is a project I created as part of my internship with IAA. 
+
+**Our prompt**: How can we integrate AI into our vehicle inventory and check-in process to improve efficiency and reduce SG&A costs?
+
+**Our solution**: Use Sightengine's image analysis API "Image Properties" model to detect low-quality images and prompt users to retake.
+
+**Benefit**: Streamlines check-in by reducing time spent on image retakes and explaining image issues.
+
+**How it works**: Image properties such as blur, darkness, or glare are retrieved and assigned a value; quality thresholds can then be used to filter out values that do not meet the standards​. If an image's values don't meet the standard, the issue will be identified.
+
+[](https://imgur.com/a/aJYys0o)
