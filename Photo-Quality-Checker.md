@@ -12,4 +12,3 @@ This is a project I created as part of my internship with IAA.
 This project was built to demonstrate the opportunity to utilize Sightengine's image analysis API, which could potentially be used in IAA's handheld check-in devices. During the presentation, I used a mobile simulator to demo this web app, making it more similar to the handheld device. 
 
 
-![Screenshot_31-7-2025_9747_smrayon github io](https://github.com/user-attachments/assets/4f11babb-c399-49e8-a34a-35a1f15fef9b)
